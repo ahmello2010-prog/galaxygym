@@ -57,9 +57,134 @@
       ]
     }
   };
+  const extraDetails = {
+    equipment: [
+      [
+        pair("كل جهاز له إحساس مختلف في الحركة، وده بيخلي اختيار التمرين ممتعًا لما تحب تغيّر روتينك. تقدر تبدأ بجهاز مألوف وتتعرف بالتدريج على الخيارات الأخرى الموجودة حولك.", "Each machine feels a little different to use, which makes it easier to bring variety into your routine. Start with a familiar station and get to know the other options gradually."),
+        pair("قبل كل مجموعة، خذ لحظة للتأكد من وضع المقعد ومساحة الحركة. التفاصيل الصغيرة دي تخلي وقتك على الجهاز أهدأ وأسهل في التنظيم، خصوصًا لما يكون عندك أكثر من تمرين في الحصة.", "Before a set, take a moment to check the seat and your range of movement. Those small adjustments make your time at the machine feel more comfortable, especially when your session includes several exercises.")
+      ],
+      [
+        pair("من الجميل في الأوزان الحرة إنك تقدر تختار حركة تناسب المساحة المتاحة لك وتتنقل بين تمارين مختلفة. الدمبلز والباربلز يقدمان خيارات واسعة، وكل اختيار له طريقة استخدامه الخاصة.", "Free weights give you room to choose between many movements and move from one exercise to another. Dumbbells and barbells each offer different ways to work, depending on the movement you are practicing."),
+        pair("رتّب أوزانك قبل البداية وأعدها إلى مكانها عند الانتهاء. لو كانت الحركة جديدة عليك، ابدأ بوزن خفيف واطلب من المدرب توضيح الطريقة المناسبة قبل زيادة الحمل.", "Set out your weights before you begin and return them when you finish. If a movement is new to you, start light and ask a trainer to explain the technique before increasing the load.")
+      ],
+      [
+        pair("الكارديو مساحة مناسبة لتغيير إيقاع الحصة، سواء كنت تفضّل المشي أو الحركة بوتيرة أسرع. اختيار الجهاز والسرعة يعتمد على راحتك وما تريد أن تركز عليه في ذلك اليوم.", "Cardio is a useful way to change the rhythm of a session, whether you prefer walking or moving at a quicker pace. Your choice of machine and speed can reflect what feels comfortable that day."),
+        pair("حاول أن تترك وقتًا للبدء والتهدئة بدل الانتقال المفاجئ بين السرعات. حتى الدقائق القليلة التي تقضيها في ضبط الجهاز تساعدك على الدخول في التمرين بصورة أكثر هدوءًا.", "Leave time to ease in and slow down instead of jumping between speeds. Even a few moments spent adjusting the machine can help you settle into the session comfortably.")
+      ]
+    ],
+    health: [
+      [
+        pair("متابعة النشاط تعني إنك تلاحظ وقت الحركة والراحة وتتعرف على إيقاعك المعتاد. مع الوقت، قد تلاحظ أن بعض الأيام تناسبها حصة أخف وأن أيامًا أخرى تسمح بنشاط أطول.", "Tracking activity means noticing when you move and rest, and learning your usual rhythm. Over time, you may find that some days suit a lighter session while others allow a little more activity."),
+        pair("لو بتستخدم ساعة رياضية، سجل المعلومات التي تهمك من غير ما تنشغل بالأرقام طوال الوقت. إحساسك أثناء الحركة مهم أيضًا، ويمكنك مشاركة ملاحظاتك مع المدرب عند الحاجة.", "If you use a fitness watch, record the details that matter to you without feeling tied to the numbers. How you feel during movement matters too, and you can share those observations with your trainer.")
+      ],
+      [
+        pair("مراجعة التقدم بتكون أوضح لما يكون عندك سجل بسيط للحصص. اكتب التمارين التي جربتها وكيف كان شعورك بعدها، ثم ارجع للملاحظات من وقت لآخر لترى الصورة بشكل أوسع.", "Progress is easier to review when you keep a simple session log. Note the exercises you tried and how you felt afterward, then look back occasionally to see the bigger picture."),
+        pair("مش لازم يكون كل أسبوع مشابهًا للي قبله. التغييرات في النوم والوقت المتاح والراحة قد تؤثر في التدريب، ومراجعة هذه التفاصيل تساعدك على اختيار أهداف واقعية تناسب جدولك.", "Every week does not need to look the same. Sleep, available time and rest can all affect training, and reviewing those details can help you choose realistic goals for your schedule.")
+      ],
+      [
+        pair("التوجيه أثناء الحصة يتيح لك أن تسأل عن أي حركة غير واضحة في وقتها. يقدر المدرب شرح الخطوات أو اقتراح تعديل بسيط في الوضعية حتى تفهم التمرين بشكل أفضل.", "Guidance during a session gives you a chance to ask about a movement as soon as it feels unclear. A trainer can explain the steps or suggest a small adjustment so you understand the exercise better."),
+        pair("شارك ما تشعر به من تعب أو عدم ارتياح، وخذ وقتًا كافيًا للراحة بين الجولات. إذا ظهر ألم أو دوار فتوقف واطلب المساعدة المناسبة قبل استكمال النشاط.", "Share how tired or uncomfortable you feel and allow enough rest between sets. If pain or dizziness appears, stop and seek appropriate help before continuing the activity.")
+      ]
+    ],
+    trainers: [
+      [
+        pair("التدريب الشخصي يبدأ عادةً بحوار عن خبرتك وما تحب أن تتعلمه. لما تكون الصورة واضحة للمدرب، يصبح من الأسهل ترتيب الحصة واختيار تمارين تناسب وقتك ومستواك الحالي.", "Personal training often begins with a conversation about your experience and what you would like to learn. A clear picture helps a trainer organize the session around your time and current level."),
+        pair("يمكنك طرح الأسئلة في أي مرحلة، سواء عن ترتيب التمارين أو فترات الراحة أو طريقة استخدام جهاز معين. الخطة المفيدة تظل قابلة للتعديل مع تغير احتياجاتك.", "You can ask questions at any point, whether about exercise order, rest periods or a particular machine. A useful plan stays flexible as your needs change.")
+      ],
+      [
+        pair("تحسين الأداء يأخذ وقتًا من الممارسة والانتباه للتفاصيل. أحيانًا تكون ملاحظة واحدة عن وضع اليدين أو سرعة الحركة كافية لتجعل التمرين أوضح وأسهل في التكرار.", "Improving technique takes practice and attention to detail. Sometimes one observation about hand position or movement speed is enough to make an exercise clearer and easier to repeat."),
+        pair("ركز على الحركة التي تؤديها الآن، واستفد من الملاحظات قبل الانتقال للتمرين التالي. التدرج في التعلم يساعدك على بناء أساس مريح بدل الاستعجال في زيادة الصعوبة.", "Focus on the movement you are doing now and use the feedback before moving on. Learning gradually gives you time to build a comfortable foundation as exercises become more challenging.")
+      ],
+      [
+        pair("الإحماء يقدم فرصة للانتقال من الراحة إلى الحركة بالتدريج. قد تبدأ بالمشي الخفيف ثم تنتقل إلى حركات بسيطة تشبه ما ستفعله في الجزء الرئيسي من الحصة.", "A warm-up gives you time to transition gradually from rest to movement. You might begin with an easy walk, then practice simple motions similar to those in the main part of the session."),
+        pair("اسأل المدرب عن إحماء يناسب تمرين اليوم والوقت المتاح لك. الروتين القصير والمنظم قد يكون أسهل في الالتزام به حين يصبح جزءًا مألوفًا من بداية كل حصة.", "Ask your trainer about a warm-up that fits the day’s workout and the time you have. A short, organized routine may be easier to keep when it becomes a familiar start to each session.")
+      ]
+    ],
+    spa: [
+      [
+        pair("بعد وقت الحركة، قد يكون الانتقال إلى مكان هادئ جزءًا لطيفًا من يومك. الإضاءة الدافئة والأجواء المريحة تساعدك على أخذ استراحة قصيرة وترك إيقاع التمرين يهدأ.", "After an active session, moving into a quiet space can be a pleasant part of your day. Warm lighting and comfortable surroundings give you a moment to pause as the pace slows."),
+        pair("خذ وقتك في اختيار ما يناسبك من خيارات الراحة المتاحة. لا تحتاج إلى الاستعجال، ويمكنك سؤال فريق المكان عن طريقة الاستخدام والمدة المناسبة قبل البدء.", "Take your time choosing among the relaxation options available. There is no need to rush, and the team can explain how to use the space and what to consider before starting.")
+      ],
+      [
+        pair("جلسة الاسترخاء تعطيك فرصة للابتعاد قليلًا عن زحمة اليوم والتركيز على الراحة. تختلف التفضيلات من شخص لآخر، لذلك يفيد أن تسأل عن الخيارات قبل اختيار الجلسة.", "A relaxation session offers a chance to step away from the busy parts of the day and focus on resting. Preferences vary, so it helps to ask about the options before choosing a session."),
+        pair("لو كنت تفضّل جلسة قصيرة أو أجواء أكثر هدوءًا، أخبر الفريق بما يناسبك. التواصل البسيط يساعد على جعل وقت الراحة أكثر وضوحًا وراحة لك.", "If you prefer a shorter session or a quieter setting, let the team know what suits you. A simple conversation can make the rest of your visit more comfortable.")
+      ],
+      [
+        pair("الراحة بعد التمرين جزء من ترتيب يومك، خصوصًا عندما تكون الحصة طويلة. اجلس قليلًا واشرب الماء واترك لنفسك فرصة للعودة إلى إيقاعك المعتاد قبل المغادرة.", "Post-workout rest can be part of planning your day, especially after a longer session. Sit for a while, drink water and give yourself time to return to your usual pace before leaving."),
+        pair("قد تفضّل الهدوء لدقائق أو مجرد استراحة بسيطة قبل العودة إلى مشاغلك. اختر ما يريحك، واجعل وقت الراحة مرنًا بحيث يتناسب مع جدولك في كل زيارة.", "You might enjoy a few quiet minutes or simply take a brief break before returning to your plans. Choose what feels comfortable and let your rest time fit the schedule of each visit.")
+      ]
+    ],
+    activities: [
+      [
+        pair("الحصص الجماعية تضيف طاقة مختلفة للتدريب، لأنك تتحرك مع أشخاص يشاركونك وقت النشاط. شرح المدرب وتسلسل التمارين يساعدانك على متابعة الحصة خطوة بخطوة.", "Group classes bring a different energy to training because you move alongside others sharing the session. The instructor’s explanation and the exercise sequence help you follow along step by step."),
+        pair("في أول حصة، ركز على فهم الحركات واختر الوتيرة التي تناسبك. يمكنك أخذ استراحة عند الحاجة والعودة للمشاركة عندما تكون مستعدًا.", "In your first class, focus on understanding the movements and choose a pace that suits you. Take a break when needed and rejoin when you feel ready.")
+      ],
+      [
+        pair("أنشطة الكارديو متنوعة في الإيقاع وطريقة الحركة، وده يسمح لك باختيار ما تحب تكراره. الدراجة الثابتة مثلًا تتيح لك تغيير المقاومة والسرعة حسب طبيعة الحصة.", "Cardio activities vary in rhythm and movement, giving you room to choose something you enjoy repeating. A stationary bike, for example, lets you adjust resistance and speed to the session."),
+        pair("جرّب فترات نشاط مريحة تتخللها فترات أهدأ. لا تحتاج إلى مقارنة سرعتك بسرعة شخص آخر، فاختيار وتيرة مناسبة يساعدك على الاستمرار والاستمتاع بالنشاط.", "Try comfortable periods of activity with calmer intervals in between. There is no need to match someone else’s speed, and a suitable pace can make the activity easier to enjoy.")
+      ],
+      [
+        pair("الرقص الشرقي يجمع بين الاستماع للإيقاع وتنسيق الحركة. يبدأ التعلم من خطوات بسيطة، ثم تتضح العلاقة بين الحركات مع الممارسة والتكرار بهدوء.", "Oriental dance brings rhythm and coordinated movement together. Learning starts with simple steps, and the relationship between movements becomes clearer with calm, repeated practice."),
+        pair("استمتع بتجربة الإيقاعات المختلفة واطلب شرح الحركة إذا احتجت إليه. التركيز على الخطوات الأساسية يمنحك وقتًا لتتعود عليها قبل إضافة حركات جديدة.", "Enjoy trying different rhythms and ask for an explanation whenever a movement is unclear. Spending time on the basics lets you get comfortable before adding new steps.")
+      ]
+    ],
+    safety: [
+      [
+        pair("المساحة المنظمة تجعل الانتقال بين الأجهزة أسهل على الجميع. قبل بدء أي حركة، لاحظ الممرات ومن يتدرب بجوارك واترك مجالًا يسمح للآخرين بالمرور براحة.", "An organized space makes moving between stations easier for everyone. Before starting a movement, notice the walkways and people nearby, and leave room for others to pass comfortably."),
+        pair("لو احتجت أدوات إضافية، ضعها في مكان واضح بعيدًا عن الممرات. هذه العادات البسيطة تساعد على بقاء منطقة التدريب مرتبة طوال وقت الحصة.", "If you need extra tools, place them where they are visible and away from walkways. Simple habits like these help keep the training area orderly throughout the session.")
+      ],
+      [
+        pair("ترتيب الأوزان بعد التمرين يسهّل على العضو التالي العثور على ما يحتاجه. لاحظ مكان كل قطعة عند استخدامها، ثم أعدها إلى الحامل أو المساحة المخصصة لها.", "Putting weights away after a session helps the next member find what they need. Notice where each item belongs when you use it, then return it to its rack or designated space."),
+        pair("تجنب ترك الدمبلز أو الأقراص في مسار الحركة، واطلب المساعدة عند نقل أي قطعة يصعب حملها. التنظيم المشترك يجعل المكان أوضح وأسهل في الاستخدام.", "Avoid leaving dumbbells or plates in the path of movement, and ask for help with items that are difficult to carry. Shared organization makes the space easier to use.")
+      ],
+      [
+        pair("كل جهاز له طريقة إعداد واستخدام خاصة به. اقرأ التعليمات الموجودة عليه إن توفرت، واسأل المدرب عن ضبطه إذا لم تكن متأكدًا من موضع المقعد أو المقابض.", "Each machine has its own setup and way of use. Read any instructions provided and ask a trainer about adjustments if you are unsure about the seat or handles."),
+        pair("ابدأ الحركة بهدوء وتأكد من وجود مساحة كافية حول الجهاز. لو لاحظت أن شيئًا لا يعمل كما تتوقع، توقف عن استخدامه وأخبر فريق المكان.", "Start the movement slowly and check that there is enough room around the machine. If something does not work as expected, stop using it and tell the team.")
+      ]
+    ]
+  };
+  const closingDetails = {
+    equipment: [
+      pair("مع الوقت هتتعرف على الأجهزة التي تفضّلها وعلى طريقة ترتيبها في الصالة. وجود خيارات متنوعة يسمح لك بالعودة لنفس الحركة أو تجربة أسلوب مختلف يناسب يومك.", "Over time, you will get to know the stations you prefer and where they are in the gym. Having options lets you revisit a familiar movement or try a different approach that suits the day."),
+      pair("ولو كنت ترتب حصة فيها أكثر من تمرين، خذ وقتك في الانتقال بين الأوزان. اختيار الأدوات بهدوء يجعل تسلسل الحركات أوضح وأسهل في المتابعة.", "If your session includes several exercises, take your time moving between weights. Choosing your equipment calmly makes the sequence easier to follow."),
+      pair("التنوع بين المشي والدراجة وغيرهما يضيف تغييرًا بسيطًا للروتين. اختَر النشاط الذي تستمتع به، واترك لنفسك مساحة لتعديل الوتيرة أثناء الحصة.", "Switching between walking, cycling and other activities adds variety to a routine. Choose an activity you enjoy and leave yourself room to adjust the pace during the session.")
+    ],
+    health: [
+      pair("المتابعة المنتظمة بتساعدك تلاحظ نمط نشاطك من غير ما تضغط على نفسك. سجل بسيط أو ملاحظة قصيرة بعد الحصة ممكن يكونا بداية مناسبة.", "Regular tracking can help you notice your activity patterns without putting pressure on yourself. A simple log or a short note after a session can be a useful place to start."),
+      pair("وأنت بتراجع ملاحظاتك، احتفظ بالأشياء الصغيرة اللي تعلمتها عن التمرين. أحيانًا فهم حركة جديدة أو الشعور براحة أكبر فيها يستحق التسجيل مثل أي تقدم آخر.", "As you review your notes, keep track of the little things you have learned. Understanding a new movement or feeling more comfortable with it can be worth noting too."),
+      pair("لو عندك سؤال عن نشاط يناسب حالتك الصحية، استشر مختصًا صحيًا مؤهلًا. يمكن للمدرب مساعدتك في فهم التمرين وتنظيمه وفق التوجيه الذي تتلقاه.", "If you have questions about activity and a health condition, consult a qualified healthcare professional. A trainer can help you understand and organize exercises around the guidance you receive.")
+    ],
+    trainers: [
+      pair("مع استمرار اللقاءات، تقدر ترجع مع المدرب للأشياء التي كانت سهلة أو صعبة في الحصص السابقة. الحوار المستمر يساعد على اختيار الخطوة التالية بوضوح.", "As sessions continue, you can revisit what felt easy or difficult in earlier workouts. An ongoing conversation helps make the next step clearer."),
+      pair("قد تختلف الملاحظات من تمرين لآخر، لأن كل حركة تحتاج إلى قدر مختلف من التوازن والتحكم. خذ وقتك في التجربة واطلب إعادة الشرح عندما تحتاج إليه.", "Feedback can differ between exercises because each movement calls for its own balance and control. Take time to practice and ask for another explanation whenever it helps."),
+      pair("الإحماء مش سباق للوصول للتمرين الرئيسي. هو وقت تهيئ فيه نفسك وتراجع الحركة القادمة، ويمكنك خلاله سؤال المدرب عن ترتيب الحصة.", "A warm-up does not need to be rushed. It is a chance to prepare, review the next movement and ask your trainer about the order of the session.")
+    ],
+    spa: [
+      pair("قد يكون الهدوء بعد التمرين هو الجزء الذي تنتظره من زيارتك. اجعل الانتقال إلى الراحة بسيطًا، واختر ما يتناسب مع وقتك وتفضيلاتك في ذلك اليوم.", "Quiet time after training may be a part of your visit you look forward to. Keep the transition simple and choose what fits your time and preferences that day."),
+      pair("من المفيد أن تعرف تفاصيل الجلسة قبل أن تبدأ، بما فيها مدتها وما تتضمنه. اسأل الفريق عن أي شيء غير واضح حتى تختار براحة.", "It helps to know the details of a session before you begin, including its length and what it includes. Ask the team about anything unclear so you can choose comfortably."),
+      pair("وأنت ترتب يومك، اترك مساحة صغيرة بين نهاية التمرين وموعدك التالي. هذه الوقفة تمنحك وقتًا لتستريح قبل العودة إلى بقية مشاغلك.", "When planning your day, leave a little space between the end of your workout and your next commitment. That pause gives you time to rest before getting on with the day.")
+    ],
+    activities: [
+      pair("يمكنك تجربة حصة مختلفة من وقت لآخر لتتعرف على أسلوب جديد في الحركة. اسأل عن طبيعة الحصة مسبقًا واختر مستوى تشعر بالراحة معه.", "You can try a different class from time to time to explore a new style of movement. Ask what the session involves beforehand and choose a level that feels comfortable."),
+      pair("لو حبيت تغيّر النشاط، جرّب جهازًا مألوفًا بوتيرة مختلفة أو اسأل عن الخيارات المتاحة. التنويع يصبح أسهل عندما تترك لنفسك حرية الاختيار.", "If you want a change, try a familiar machine at a different pace or ask about the options available. Variety is easier to enjoy when you have room to choose."),
+      pair("مع تكرار الخطوات، يصبح التعرف على الإيقاع أسهل. تابع شرح المدرب واستمتع بالتعلم على مهل، وخذ استراحة إذا احتجت إليها أثناء الحصة.", "As you repeat the steps, the rhythm can become easier to recognize. Follow the instructor’s explanation, enjoy learning at your own pace and take a break if you need one.")
+    ],
+    safety: [
+      pair("احترام مساحة الآخرين يشمل الانتظار حتى ينتهي الشخص من استخدام الجهاز قبل الاقتراب منه. التواصل الهادئ يساعد على مشاركة المكان بصورة مريحة للجميع.", "Respecting other people’s space includes waiting until someone finishes using a machine before approaching it. Calm communication helps everyone share the space comfortably."),
+      pair("بعد إعادة الأدوات، تأكد أنها مستقرة في مكانها وأن المنطقة حول الحامل خالية. هذه الخطوة البسيطة تسهّل بداية التمرين على العضو التالي.", "After returning equipment, check that it is stable and the area around the rack is clear. This small step makes it easier for the next member to begin."),
+      pair("إذا كنت تستخدم جهازًا لأول مرة، اطلب توضيحًا عمليًا لطريقة ضبطه. معرفة الإعدادات الأساسية تساعدك على أخذ وقتك أثناء التدريب والانتباه لمساحتك.", "If you are using a machine for the first time, ask for a practical explanation of its setup. Knowing the basic adjustments lets you take your time and pay attention to your space.")
+    ]
+  };
+  Object.entries(services).forEach(([key, service]) => {
+    service.sections.forEach((section, index) => {
+      section.paragraphs = [...extraDetails[key][index], closingDetails[key][index]];
+    });
+  });
+
   const ui = {
     home: pair("العودة للرئيسية", "Back to home"),
     language: pair("اختيار اللغة", "Choose language"),
+    menu: pair("القائمة الرئيسية", "Main menu"),
     service: pair("خدمات الجيم", "Gym services"),
     details: pair("تفاصيل الخدمة", "Service details"),
     related: pair("اكتشف خدمات أخرى", "Explore other services"),

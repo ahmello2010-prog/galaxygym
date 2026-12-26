@@ -1,0 +1,16 @@
+{
+  "name": "Galaxy Gym",
+  "short_name": "Galaxy Gym",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050605",
+  "theme_color": "#050605",
+  "icons": [
+    {
+      "src": "img/galaxy-gym-logo-transparent.png",
+      "sizes": "1536x1536",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

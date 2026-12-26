@@ -4,6 +4,45 @@
   min-width: 0;
 }
 
+.language-switch:has([data-language]) {
+  display: flex;
+  align-items: center;
+  direction: ltr;
+  gap: 3px;
+  padding: 3px;
+}
+.language-switch [data-language] {
+  border: 0;
+  border-radius: 20px;
+  padding: 5px 8px;
+  background: transparent;
+  color: #ddd;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.language-switch [data-language].active {
+  color: #101500;
+  background: #b5e900;
+}
+.language-switch [data-language]:focus-visible {
+  outline: 2px solid #c5ff00;
+  outline-offset: 2px;
+}
+
+.site-footer { flex-wrap: wrap; }
+.developer-credit {
+  flex: 0 0 100%;
+  order: 5;
+  padding: 9px 0 2px;
+  border-top: 1px solid #272a24;
+  color: #aaa;
+  font-size: 11px;
+  text-align: center;
+}
+.developer-credit a { color: #b5e900; font-weight: 700; }
+.developer-credit a:hover, .developer-credit a:focus-visible { text-decoration: underline; }
+
 .feature-strip .feature::after {
   pointer-events: none;
 }
@@ -38,6 +77,44 @@
     min-height: 67px;
     padding: 5px 3px;
   }
+}
+
+@media (max-width: 760px) {
+  .site-header { padding: 0 12px; gap: 8px; }
+  .site-header .menu-toggle { display: block; order: 1; margin-left: auto; cursor: pointer; }
+  .site-header .language-switch { order: 2; margin-right: 0; }
+  html[dir="rtl"] .main-nav.open a { direction: rtl; }
+}
+
+@media (max-width: 600px) {
+  .hero { height: 340px; padding: 0 18px; }
+  .hero-copy { padding-top: 28px; }
+  .hero-brand { font-size: clamp(30px, 9vw, 38px); }
+  .tagline { font-size: 11px; letter-spacing: 3px; }
+  .hero h1 { font-size: 21px; line-height: 1.4; }
+  .hero-description { font-size: 12px; margin-bottom: 12px; }
+  .hero .button-primary { font-size: 12px; padding: 8px 18px; }
+  .hero-slogan { font-size: 19px; bottom: 25px; }
+  .feature-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 10px;
+  }
+  .feature-strip .feature::after { display: none; }
+  .feature-link {
+    min-height: 72px;
+    background: #151812;
+    border-color: #2b3224;
+  }
+  .feature-strip .feature h3 { font-size: 12px; }
+  .feature-strip .feature p { font-size: 10px; }
+  .feature-strip .feature-icon { font-size: 19px; }
+  .middle-section { gap: 16px; }
+  .section-heading { font-size: 14px; margin-bottom: 9px; }
+  .trainer-card { height: 150px; }
+  .plan-card { min-height: 140px; }
+  .gallery-row { height: 88px; }
+  .location-panel, .contact-panel { min-height: 112px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

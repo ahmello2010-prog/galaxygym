@@ -44,6 +44,7 @@
         const number = element("span", "detail-number", String(index + 1).padStart(2, "0"));
         number.setAttribute("aria-hidden", "true");
         copy.append(number, element("h2", "", t(section.title)), element("p", "", t(section.description)));
+        section.paragraphs.forEach((paragraph) => copy.append(element("p", "", t(paragraph))));
         card.append(image, copy);
         sections.append(card);
       });
