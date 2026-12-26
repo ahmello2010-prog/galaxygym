@@ -418,84 +418,6 @@
         margin: 0;
         color: #ddd;
       }
-      .plans-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 12px;
-        align-items: stretch;
-      }
-      .plan-card {
-        position: relative;
-        text-align: center;
-        border: 1px solid #444;
-        border-radius: 14px;
-        background: linear-gradient(145deg, #151615, #090a09);
-        padding: 16px 10px 10px;
-        min-height: 180px;
-      }
-      .plan-star {
-        display: block;
-        color: var(--lime);
-        font-size: 24px;
-        line-height: 1;
-        margin-bottom: 8px;
-      }
-      .plan-card h3 {
-        font-size: 14px;
-        margin: 0 0 8px;
-      }
-      .price {
-        font:
-          800 24px Montserrat,
-          sans-serif;
-        margin: 0 0 8px;
-        white-space: nowrap;
-      }
-      .price small {
-        font-size: 13px;
-      }
-      .plan-card ul {
-        list-style: none;
-        padding: 0;
-        margin: 0 0 9px;
-        text-align: right;
-        font-size: 10px;
-      }
-      .plan-card li:after {
-        content: "✓";
-        color: var(--lime);
-        margin-right: 7px;
-        font-weight: 900;
-      }
-      .plan-button {
-        display: block;
-        border: 1px solid var(--lime);
-        border-radius: 20px;
-        padding: 5px 8px;
-        font-size: 11px;
-        font-weight: 800;
-      }
-      .plan-button:hover,
-      .featured-plan .plan-button {
-        background: var(--lime);
-        color: #101300;
-      }
-      .featured-plan {
-        border-color: var(--lime);
-        box-shadow: 0 0 18px #a9df0030;
-        transform: translateY(-2px);
-      }
-      .popular {
-        position: absolute;
-        top: -12px;
-        right: 18%;
-        background: var(--lime);
-        color: #111;
-        padding: 3px 18px;
-        font-size: 10px;
-        font-weight: 900;
-        clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
-      }
       .bottom-section {
         max-width: 1450px;
         margin: 0 auto 10px;
@@ -506,7 +428,6 @@
         align-items: stretch;
       }
       .gallery-panel,
-      .location-panel,
       .contact-panel {
         background: linear-gradient(130deg, #111210, #090a09);
         border: 1px solid #242724;
@@ -568,7 +489,6 @@
       .gallery-arrow.next {
         right: -5px;
       }
-      .location-panel,
       .contact-panel {
         text-align: center;
       }
@@ -577,17 +497,10 @@
         color: var(--lime);
         line-height: 1;
       }
-      .location-panel h3,
       .contact-panel h3 {
         font-size: 14px;
         color: var(--lime);
         margin: 0 0 4px;
-      }
-      .location-panel p {
-        font:
-          12px/1.4 Montserrat,
-          sans-serif;
-        margin: 0 0 7px;
       }
       .outline-button {
         display: inline-block;
@@ -859,33 +772,6 @@
         .trainer-card p {
           font-size: 10px;
         }
-        .plans-grid {
-          gap: 8px;
-        }
-        .plan-card {
-          padding: 14px 6px 9px;
-          min-height: 176px;
-        }
-        .plan-card h3 {
-          font-size: 11px;
-        }
-        .price {
-          font-size: 18px;
-        }
-        .price small {
-          font-size: 10px;
-        }
-        .plan-card ul {
-          font-size: 9px;
-        }
-        .plan-button {
-          font-size: 10px;
-        }
-        .popular {
-          font-size: 8px;
-          padding: 3px 9px;
-          right: 10%;
-        }
         .bottom-section {
           padding: 0 14px;
           grid-template-columns: 1fr 1fr;
@@ -897,7 +783,6 @@
         .gallery-row {
           height: 105px;
         }
-        .location-panel,
         .contact-panel {
           min-height: 140px;
           padding: 10px 8px;
@@ -935,15 +820,6 @@
         }
       }
       @media (max-width: 390px) {
-        .plans-grid {
-          grid-template-columns: 1fr;
-        }
-        .plan-card {
-          min-height: 160px;
-        }
-        .plan-card ul {
-          text-align: center;
-        }
         .bottom-section {
           grid-template-columns: 1fr;
         }
@@ -961,78 +837,10 @@
           margin-right: 8px;
         }
       }
-
-      .join-modal[hidden] {
-        display: none;
-      }
-      .join-modal {
-        position: fixed;
-        inset: 0;
-        z-index: 60;
-        background: #000c;
-        display: grid;
-        place-items: center;
-        padding: 16px;
-      }
-      .join-dialog {
-        position: relative;
-        width: min(100%, 480px);
-        max-height: 90vh;
-        overflow: auto;
-        background: #101110;
-        border: 1px solid #718c00;
-        border-radius: 16px;
-        padding: 22px;
-        color: #fff;
-      }
-      .join-dialog h2 {
-        color: var(--lime);
-        margin: 0 0 8px;
-      }
-      .join-close {
-        position: absolute;
-        right: 12px;
-        top: 8px;
-        background: none;
-        border: 0;
-        color: #fff;
-        font-size: 28px;
-        cursor: pointer;
-      }
-      .join-form {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 11px;
-      }
-      .join-form label {
-        display: grid;
-        gap: 5px;
-        font-size: 13px;
-      }
-      .join-form input,
-      .join-form select {
-        min-width: 0;
-        width: 100%;
-        padding: 9px;
-        background: #080908;
-        color: #fff;
-        border: 1px solid #45483d;
-        border-radius: 7px;
-      }
-      .join-form button,
-      .join-status {
-        grid-column: 1/-1;
-      }
-      .join-status {
-        margin: 0;
-        color: var(--lime);
-      }
       .button,
       .outline-button,
-      .join-plan,
       .language-switch,
       .gallery-arrow,
-      .join-close,
       .back-top,
       button:not(.menu-toggle),
       select,
@@ -1040,88 +848,11 @@
       input[type="submit"] {
         cursor: pointer;
       }
-      .plan-card .plan-button.join-plan {
-        position: relative;
-        overflow: hidden;
-        width: 100%;
-        margin-top: 4px;
-        padding: 12px 14px;
-        border: 1.5px solid var(--lime);
-        border-radius: 999px;
-        font:
-          900 15px/1.2 Cairo,
-          Montserrat,
-          sans-serif;
-        letter-spacing: 0.3px;
-        color: var(--lime2);
-        background: linear-gradient(145deg, #1b1f0e, #0b0d06);
-        box-shadow:
-          0 6px 18px #b5e90024,
-          inset 0 1px 0 #ffffff14;
-        transition:
-          transform 0.2s ease,
-          box-shadow 0.2s ease,
-          background 0.2s ease,
-          color 0.2s ease;
-      }
-      .plan-card .plan-button.join-plan::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: -70%;
-        width: 45%;
-        height: 100%;
-        background: linear-gradient(100deg, transparent, #ffffff55, transparent);
-        transform: skewX(-20deg);
-        transition: left 0.6s ease;
-        pointer-events: none;
-      }
-      .plan-card .plan-button.join-plan:hover,
-      .featured-plan .plan-button.join-plan {
-        color: #101300;
-        background: linear-gradient(135deg, var(--lime2), var(--lime) 55%, #8fb800);
-        box-shadow:
-          0 8px 22px #b5e9004d,
-          inset 0 1px 0 #ffffff66;
-      }
-      .featured-plan .plan-button.join-plan {
-        box-shadow:
-          0 8px 24px #b5e90066,
-          inset 0 1px 0 #ffffff66;
-      }
-      .plan-card .plan-button.join-plan:hover {
-        transform: translateY(-3px);
-        box-shadow:
-          0 12px 28px #b5e90070,
-          inset 0 1px 0 #ffffff77;
-      }
-      .plan-card .plan-button.join-plan:hover::before {
-        left: 130%;
-      }
-      .plan-card .plan-button.join-plan:active {
-        transform: translateY(0) scale(0.98);
-      }
-      .plan-card .plan-button.join-plan:focus-visible {
-        outline: 2px solid #fff;
-        outline-offset: 2px;
-      }
       @media (max-width: 760px) {
-        .plan-card .plan-button.join-plan {
-          padding: 10px 8px;
-          font-size: 13px;
-        }
       }
       @media (max-width: 390px) {
-        .plan-card .plan-button.join-plan {
-          padding: 11px 10px;
-          font-size: 14px;
-        }
       }
       @media (prefers-reduced-motion: reduce) {
-        .plan-card .plan-button.join-plan,
-        .plan-card .plan-button.join-plan::before {
-          transition: none;
-        }
       }
       .contact-panel > a {
         font-size: 18px;
@@ -1142,6 +873,55 @@
           margin: 6px 0;
         }
       }
+
+      .branches-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+      .branch-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 16px 10px;
+        text-align: center;
+        background: linear-gradient(130deg, #111210, #090a09);
+        border: 1px solid #242724;
+        border-radius: 15px;
+      }
+      .branch-card h3 {
+        margin: 0;
+        font-size: 14px;
+      }
+      .branch-card p {
+        margin: 0;
+        font-size: 12px;
+        color: #bbb;
+      }
+      .bottom-section {
+        grid-template-columns: 2.15fr 0.9fr 0.8fr;
+      }
+      @media (max-width: 900px) {
+        .bottom-section {
+          grid-template-columns: 1.6fr 1fr;
+        }
+      }
+      @media (max-width: 760px) {
+        .bottom-section {
+          grid-template-columns: 1fr;
+        }
+        .gallery-panel,
+        .contact-panel {
+          grid-column: 1 / -1;
+        }
+      }
+      @media (max-width: 600px) {
+        .branches-grid {
+          grid-template-columns: 1fr;
+        }
+      }
     </style>
     <link rel="stylesheet" href="css/service-cards.css" />
     <script defer src="js/service-translations.js"></script>
@@ -1159,7 +939,7 @@
         <a href="#about" data-ar="عن الجيم" data-en="About">عن الجيم</a>
         <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
         <a href="#trainers" data-ar="المدربين" data-en="Trainers">المدربين</a>
-        <a href="#plans" data-ar="الباقات" data-en="Plans">الباقات</a>
+
         <a href="#gallery" data-ar="معرض الصور" data-en="Gallery">معرض الصور</a>
         <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
       </nav>
@@ -1289,47 +1069,52 @@
             </article>
           </div>
         </div>
-        <div class="plans-block" id="plans">
-          <div class="section-heading">
-            <span data-ar="باقات الاشتراك" data-en="Membership plans">باقات الاشتراك</span><b></b>
-          </div>
-          <div class="plans-grid">
-            <article class="plan-card">
-              <span class="plan-star">☆</span>
-              <h3 data-ar="باقة 3 شهور" data-en="3 Months Plan">باقة 3 شهور</h3>
-              <p class="price">1,800 <small>EGP</small></p>
-              <ul>
-                <li data-ar="جميع المميزات" data-en="All benefits">جميع المميزات</li>
-                <li data-ar="متابعة مجانية" data-en="Free follow-up">متابعة مجانية</li>
-              </ul>
-              <button type="button" class="plan-button join-plan" data-ar="اشترك الآن" data-en="Join now">
-                اشترك الآن
-              </button>
+        <div class="branches-block" id="branches">
+          <div class="section-heading"><span data-ar="فروعنا" data-en="Our branches">فروعنا</span><b></b></div>
+          <div class="branches-grid">
+            <article class="branch-card">
+              <span class="panel-icon">⌖</span>
+              <h3 data-ar="فرع حدائق أكتوبر" data-en="October Gardens branch">فرع حدائق أكتوبر</h3>
+              <p data-ar="حدائق أكتوبر، مدينة 6 أكتوبر" data-en="October Gardens, 6 October City">
+                حدائق أكتوبر، مدينة 6 أكتوبر
+              </p>
+              <a
+                class="outline-button"
+                href="https://www.google.com/maps/search/?api=1&query=Galaxy+Gym+October+Gardens"
+                target="_blank"
+                rel="noopener"
+                data-ar="اعرف على الخريطة"
+                data-en="Find us on map"
+                >اعرف على الخريطة</a
+              >
             </article>
-            <article class="plan-card featured-plan">
-              <span class="popular" data-ar="الأكثر طلباً" data-en="Most popular">الأكثر طلباً</span
-              ><span class="plan-star">☆</span>
-              <h3 data-ar="باقة 6 شهور" data-en="6 Months Plan">باقة 6 شهور</h3>
-              <p class="price">3,000 <small>EGP</small></p>
-              <ul>
-                <li data-ar="جميع المميزات" data-en="All benefits">جميع المميزات</li>
-                <li data-ar="خصم مميز" data-en="Special discount">خصم مميز</li>
-              </ul>
-              <button type="button" class="plan-button join-plan" data-ar="اشترك الآن" data-en="Join now">
-                اشترك الآن
-              </button>
+            <article class="branch-card">
+              <span class="panel-icon">⌖</span>
+              <h3 data-ar="اسم الفرع الثاني" data-en="Second branch name">اسم الفرع الثاني</h3>
+              <p data-ar="عنوان الفرع الثاني" data-en="Second branch address">عنوان الفرع الثاني</p>
+              <a
+                class="outline-button"
+                href="https://www.google.com/maps/search/?api=1&query=Galaxy+Gym"
+                target="_blank"
+                rel="noopener"
+                data-ar="اعرف على الخريطة"
+                data-en="Find us on map"
+                >اعرف على الخريطة</a
+              >
             </article>
-            <article class="plan-card">
-              <span class="plan-star">☆</span>
-              <h3 data-ar="باقة السنة" data-en="Annual Plan">باقة السنة</h3>
-              <p class="price">5,000 <small>EGP</small></p>
-              <ul>
-                <li data-ar="جميع المميزات" data-en="All benefits">جميع المميزات</li>
-                <li data-ar="أفضل سعر" data-en="Best value">أفضل سعر</li>
-              </ul>
-              <button type="button" class="plan-button join-plan" data-ar="اشترك الآن" data-en="Join now">
-                اشترك الآن
-              </button>
+            <article class="branch-card">
+              <span class="panel-icon">⌖</span>
+              <h3 data-ar="اسم الفرع الثالث" data-en="Third branch name">اسم الفرع الثالث</h3>
+              <p data-ar="عنوان الفرع الثالث" data-en="Third branch address">عنوان الفرع الثالث</p>
+              <a
+                class="outline-button"
+                href="https://www.google.com/maps/search/?api=1&query=Galaxy+Gym"
+                target="_blank"
+                rel="noopener"
+                data-ar="اعرف على الخريطة"
+                data-en="Find us on map"
+                >اعرف على الخريطة</a
+              >
             </article>
           </div>
         </div>
@@ -1356,20 +1141,6 @@
             </div>
             <button class="gallery-arrow next" aria-label="Next">›</button>
           </div>
-        </div>
-        <div class="location-panel">
-          <span class="panel-icon">⌖</span>
-          <h3 data-ar="موقعنا" data-en="Our location">موقعنا</h3>
-          <p>October Gardens,<br />6 October City, Egypt</p>
-          <a
-            href="https://www.google.com/maps/search/?api=1&query=Galaxy+Gym+October+Gardens"
-            target="_blank"
-            rel="noopener"
-            class="outline-button"
-            data-ar="اعرف على الخريطة"
-            data-en="Find us on map"
-            >اعرف على الخريطة</a
-          >
         </div>
         <div class="contact-panel" id="contact">
           <h3 data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</h3>
@@ -1410,7 +1181,6 @@
         ><a href="#about" data-ar="عن الجيم" data-en="About">عن الجيم</a
         ><a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a
         ><a href="#trainers" data-ar="المدربين" data-en="Trainers">المدربين</a
-        ><a href="#plans" data-ar="الباقات" data-en="Plans">الباقات</a
         ><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
       </div>
       <a class="back-top" href="#home" aria-label="Back to top">↑</a>
@@ -1419,44 +1189,6 @@
         <a href="https://ahmello-web.vercel.app/" target="_blank" rel="noopener" dir="ltr">Ahmed|Web</a>
       </div>
     </footer>
-    <div class="join-modal" id="join-modal" hidden>
-      <section class="join-dialog" role="dialog" aria-modal="true" aria-labelledby="join-title">
-        <button type="button" class="join-close" aria-label="Close">×</button>
-        <h2 id="join-title" data-ar="طلب الاشتراك" data-en="Subscription request">طلب الاشتراك</h2>
-        <p data-ar="املأ بياناتك وبيانات التحويل البنكي." data-en="Enter your details and bank transfer information.">
-          املأ بياناتك وبيانات التحويل البنكي.
-        </p>
-        <form class="join-form">
-          <label
-            ><span data-ar="الاسم بالكامل" data-en="Full name">الاسم بالكامل</span
-            ><input name="name" required autocomplete="name" /></label
-          ><label
-            ><span data-ar="رقم الهاتف" data-en="Phone number">رقم الهاتف</span
-            ><input name="phone" type="tel" required autocomplete="tel" /></label
-          ><label
-            ><span data-ar="الباقة" data-en="Plan">الباقة</span
-            ><select name="plan">
-              <option value="3months" data-ar="باقة 3 شهور" data-en="3 month plan">باقة 3 شهور</option>
-              <option value="6months" data-ar="باقة 6 شهور" data-en="6 month plan">باقة 6 شهور</option>
-              <option value="annual" data-ar="باقة السنة" data-en="Annual plan">باقة السنة</option>
-            </select></label
-          ><label
-            ><span data-ar="المبلغ المحول (جنيه)" data-en="Transferred amount (EGP)">المبلغ المحول (جنيه)</span
-            ><input name="amount" type="number" min="1" required /></label
-          ><label
-            ><span data-ar="رقم مرجع التحويل" data-en="Transfer reference">رقم مرجع التحويل</span
-            ><input name="reference" required /></label
-          ><label
-            ><span data-ar="إيصال التحويل (يُرفق في واتساب)" data-en="Transfer receipt (attach in WhatsApp)"
-              >إيصال التحويل (يُرفق في واتساب)</span
-            ><input name="receipt" type="file" accept="image/*,.pdf" /></label
-          ><button class="button button-primary" type="submit" data-ar="إرسال طلب الاشتراك" data-en="Send request">
-            إرسال طلب الاشتراك
-          </button>
-          <p class="join-status" role="status"></p>
-        </form>
-      </section>
-    </div>
     <script>
       (() => {
         const menuButton = document.querySelector(".menu-toggle");
@@ -1528,70 +1260,6 @@
         gallery.addEventListener("focusout", startGalleryAutoplay);
         startGalleryAutoplay();
         window.addEventListener("resize", () => gallerySetPosition(galleryIndex));
-        const joinModal = document.querySelector("#join-modal");
-        const joinForm = joinModal.querySelector(".join-form");
-        const planValues = ["3months", "6months", "annual"];
-        const planAmounts = [1800, 3000, 5000];
-        document.querySelectorAll(".join-plan").forEach((button, index) =>
-          button.addEventListener("click", () => {
-            joinForm.elements.plan.value = planValues[index];
-            joinForm.elements.amount.value = planAmounts[index];
-            joinModal.hidden = false;
-            joinForm.elements.name.focus();
-          })
-        );
-        const closeJoinModal = () => {
-          joinModal.hidden = true;
-        };
-        joinModal.querySelector(".join-close").addEventListener("click", closeJoinModal);
-        joinModal.addEventListener("click", (event) => {
-          if (event.target === joinModal) closeJoinModal();
-        });
-        document.addEventListener("keydown", (event) => {
-          if (event.key === "Escape" && !joinModal.hidden) closeJoinModal();
-        });
-        const WHATSAPP_NUMBER = "201030674439";
-        joinForm.addEventListener("submit", (event) => {
-          event.preventDefault();
-          const isAr = document.documentElement.lang === "ar";
-          const lang = isAr ? "ar" : "en";
-          const f = joinForm.elements;
-          const planOption = f.plan.options[f.plan.selectedIndex];
-          const planName = planOption.dataset[lang] || planOption.textContent;
-          const name = f.name.value.trim();
-          const phone = f.phone.value.trim();
-          const amount = f.amount.value.trim();
-          const reference = f.reference.value.trim();
-          const text = isAr
-            ? [
-                "طلب اشتراك جديد - Galaxy Gym",
-                "",
-                `الاسم: ${name}`,
-                `رقم الهاتف: ${phone}`,
-                `الباقة: ${planName}`,
-                `المبلغ المحول: ${amount} جنيه`,
-                `رقم مرجع التحويل: ${reference}`,
-                "",
-                "سأرفق صورة إيصال التحويل في المحادثة."
-              ].join("\n")
-            : [
-                "New subscription request - Galaxy Gym",
-                "",
-                `Name: ${name}`,
-                `Phone: ${phone}`,
-                `Plan: ${planName}`,
-                `Transferred amount: ${amount} EGP`,
-                `Transfer reference: ${reference}`,
-                "",
-                "I will attach the transfer receipt image in this chat."
-              ].join("\n");
-          const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
-          joinModal.querySelector(".join-status").textContent = isAr
-            ? "تم فتح واتساب برسالتك جاهزة. من فضلك أرفق صورة إيصال التحويل داخل المحادثة قبل الإرسال."
-            : "WhatsApp is opening with your message ready. Please attach the transfer receipt image in the chat before sending.";
-          const win = window.open(url, "_blank", "noopener");
-          if (!win) window.location.href = url;
-        });
         const sections = [...document.querySelectorAll("main section[id], main div[id]")];
         const navLinks = [...document.querySelectorAll(".main-nav a")];
         const observer = new IntersectionObserver(
