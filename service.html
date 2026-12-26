@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#050605">
+    <meta name="description" content="Explore Galaxy Gym services.">
+    <title>Galaxy Gym | خدمات الجيم</title>
+    <link rel="icon" href="img/galaxy-gym-logo-transparent.png">
+    <link rel="stylesheet" href="css/service-page.css">
+    <script defer src="js/service-translations.js"></script>
+    <script defer src="js/service-page.js"></script>
+  </head>
+  <body class="service-page">
+    <header class="service-header">
+      <div class="service-header-inner">
+        <a class="home-link" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+          <span data-i18n="home">العودة للرئيسية</span>
+        </a>
+        <a class="service-brand" href="index.html" aria-label="Galaxy Gym">
+          <span class="brand-mark"><img src="img/galaxy-gym-logo-transparent.png" alt=""></span>
+          <span>GALAXY GYM</span>
+        </a>
+        <div class="service-languages" role="group" data-i18n-label="language" aria-label="اختيار اللغة">
+          <button type="button" data-language="ar" lang="ar" aria-pressed="true">AR</button>
+          <button type="button" data-language="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+    <main class="service-main" id="service-main">
+      <div id="service-content"></div>
+      <nav class="related-services" aria-labelledby="related-title">
+        <div class="related-heading">
+          <span class="section-rule" aria-hidden="true"></span>
+          <h2 id="related-title" data-i18n="related">اكتشف خدمات أخرى</h2>
+        </div>
+        <div class="related-grid" id="related-grid"></div>
+      </nav>
+      <noscript>يرجى تفعيل JavaScript لعرض تفاصيل الخدمات. Please enable JavaScript to view service details.</noscript>
+    </main>
+    <footer class="service-footer"><span>GALAXY GYM</span><span>COMMIT TO BE FIT</span></footer>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+/* The home page keeps its existing service strip and makes each tile a link. */
+.feature-strip .feature {
+  padding: 0;
+  min-width: 0;
+}
+
+.feature-strip .feature::after {
+  pointer-events: none;
+}
+
+.feature-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 78px;
+  height: 100%;
+  padding: 8px 6px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.feature-link:hover,
+.feature-link:focus-visible {
+  background: #202617;
+  border-color: #718b27;
+  transform: translateY(-2px);
+}
+
+.feature-link:focus-visible {
+  outline: 2px solid #c5ff00;
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  .feature-link {
+    min-height: 67px;
+    padding: 5px 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-link { transition: none; }
+  .feature-link:hover, .feature-link:focus-visible { transform: none; }
+}
