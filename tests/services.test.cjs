@@ -56,8 +56,8 @@ test("all six home links have three bilingual sections and local JPEGs", () => {
   assert.equal(images.size, 18);
 });
 
-test("home footer credits Ahmed|Web with the requested link", () => {
-  assert.match(home, /class="developer-credit"[\s\S]*?href="https:\/\/ahmello-web\.vercel\.app\/"[\s\S]*?>Ahmed\|Web<\/a>/);
+test("home footer credits Optic company", () => {
+  assert.match(home, /class="developer-credit"[\s\S]*?<a>Optic company<\/a>/);
 });
 
 test("language changes direction and persists the selected language", () => {
