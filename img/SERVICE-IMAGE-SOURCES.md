@@ -13,9 +13,9 @@ These photos are authentic Galaxy Gym photos stored locally in this folder, repl
 | service-trainers.jpg | Galaxy Gym trainer assisting member |
 | service-trainers-performance.jpg | Galaxy Gym gymnastics technique coaching |
 | service-trainers-warmup.jpg | Galaxy Gym warm-up & stretching mat |
-| service-spa.jpg | Galaxy Gym specialized massage workshop |
-| service-spa-relaxation.jpg | Galaxy Gym massage & relaxation session |
-| service-spa-rest.jpg | Galaxy Gym exterior & outdoor pool area |
+| service-spa.jpg | Generated gym sauna & spa surroundings |
+| service-spa-relaxation.jpg | Generated gym massage & relaxation room |
+| service-spa-rest.jpg | Generated gym post-workout recovery lounge |
 | service-activities.jpg | Galaxy Gym karate group class |
 | service-activities-cardio.jpg | Galaxy Gym indoor cycling cardio |
 | service-activities-dance.jpg | Galaxy Gym gymnastics & movement class |

@@ -396,7 +396,7 @@
         object-fit: cover;
         object-position: center;
         filter: none;
-        border: 2px solid var(--lime);
+        border: 2px solid #555852;
       }
       .trainer-card div {
         position: absolute;
@@ -612,13 +612,15 @@
           right: 3%;
         }
         .middle-section {
-          gap: 20px;
+          grid-template-columns: 1fr;
+          gap: 28px;
         }
         .trainers-block {
-          padding-left: 20px;
+          border-left: 0;
+          padding-left: 0;
         }
         .trainer-card {
-          height: 155px;
+          height: 180px;
         }
         .bottom-section {
           grid-template-columns: 1.6fr 0.8fr 0.8fr;
@@ -902,6 +904,24 @@
       .bottom-section {
         grid-template-columns: 2.15fr 0.9fr 0.8fr;
       }
+      @media (min-width: 761px) and (max-width: 1100px) {
+        .trainers-block .section-heading,
+        .branches-block .section-heading {
+          justify-content: center;
+        }
+        .trainer-grid {
+          max-width: 760px;
+          margin: 0 auto;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 16px;
+        }
+        .branches-grid {
+          max-width: 820px;
+          margin: 0 auto;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 16px;
+        }
+      }
       @media (max-width: 900px) {
         .bottom-section {
           grid-template-columns: 1.6fr 1fr;
@@ -1031,9 +1051,8 @@
             <article class="trainer-card">
               <img
                 class="trainer-photo-circle"
-                src="img/mohamed-nader.png"
-                alt="محمد نادر"
-                onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2088%2088%27%3E%3Crect%20width=%2788%27%20height=%2788%27%20fill=%27%23151712%27/%3E%3Ccircle%20cx=%2744%27%20cy=%2734%27%20r=%2715%27%20fill=%27%23b5e900%27/%3E%3Cpath%20d=%27M14%2088c0-20%2013-31%2030-31s30%2011%2030%2031z%27%20fill=%27%23b5e900%27/%3E%3C/svg%3E'" />
+                src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2088%2088'%3E%3Crect%20width='88'%20height='88'%20fill='%232b2d2b'/%3E%3Ccircle%20cx='44'%20cy='33'%20r='15'%20fill='%2391958f'/%3E%3Cpath%20d='M16%2088c0-18%2012.5-29%2028-29s28%2011%2028%2029z'%20fill='%2391958f'/%3E%3C/svg%3E"
+                alt="محمد نادر" />
               <div>
                 <h3 data-ar="محمد نادر" data-en="Mohamed Nader">محمد نادر</h3>
                 <p data-ar="مدرب لياقة بدنية" data-en="Fitness coach">مدرب لياقة بدنية</p>
@@ -1041,8 +1060,9 @@
             </article>
             <article class="trainer-card">
               <img
-                src="/assets/aistudio/gym5_01b8fe46.jpg"
-                alt="أحمد علي - مدرب Galaxy Gym" />
+                class="trainer-photo-circle"
+                src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2088%2088'%3E%3Crect%20width='88'%20height='88'%20fill='%232b2d2b'/%3E%3Ccircle%20cx='44'%20cy='33'%20r='15'%20fill='%2391958f'/%3E%3Cpath%20d='M16%2088c0-18%2012.5-29%2028-29s28%2011%2028%2029z'%20fill='%2391958f'/%3E%3C/svg%3E"
+                alt="أحمد علي" />
               <div>
                 <h3 data-ar="أحمد علي" data-en="Ahmed Ali">أحمد علي</h3>
                 <p data-ar="مدرب كمال أجسام" data-en="Bodybuilding coach">مدرب كمال أجسام</p>
@@ -1050,8 +1070,9 @@
             </article>
             <article class="trainer-card">
               <img
-                src="/assets/aistudio/gym6_787df9bb.jpg"
-                alt="محمد خالد - مدرب Galaxy Gym" />
+                class="trainer-photo-circle"
+                src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2088%2088'%3E%3Crect%20width='88'%20height='88'%20fill='%232b2d2b'/%3E%3Ccircle%20cx='44'%20cy='33'%20r='15'%20fill='%2391958f'/%3E%3Cpath%20d='M16%2088c0-18%2012.5-29%2028-29s28%2011%2028%2029z'%20fill='%2391958f'/%3E%3C/svg%3E"
+                alt="محمد خالد" />
               <div>
                 <h3 data-ar="محمد خالد" data-en="Mohamed Khaled">محمد خالد</h3>
                 <p data-ar="مدرب كارديو" data-en="Cardio coach">مدرب كارديو</p>
@@ -1059,8 +1080,9 @@
             </article>
             <article class="trainer-card">
               <img
-                src="/assets/aistudio/gym12_dd4c8d00.jpg"
-                alt="دينا أحمد - مدربة Galaxy Gym" />
+                class="trainer-photo-circle"
+                src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2088%2088'%3E%3Crect%20width='88'%20height='88'%20fill='%232b2d2b'/%3E%3Ccircle%20cx='44'%20cy='33'%20r='15'%20fill='%2391958f'/%3E%3Cpath%20d='M16%2088c0-18%2012.5-29%2028-29s28%2011%2028%2029z'%20fill='%2391958f'/%3E%3C/svg%3E"
+                alt="دينا أحمد" />
               <div>
                 <h3 data-ar="دينا أحمد" data-en="Dina Ahmed">دينا أحمد</h3>
                 <p data-ar="مدربة رقص شرقي" data-en="Dance instructor">مدربة رقص شرقي</p>
@@ -1165,8 +1187,8 @@
                 src="/assets/aistudio/gym14_5e2a424f.jpg"
                 alt="تمارين التوازن والجمباز في Galaxy Gym" />
               <img
-                src="/assets/aistudio/classgym10_94832cef.jpg"
-                alt="جلسات وورش التدليك في Galaxy Gym" />
+                src="img/service-spa.jpg"
+                alt="أجواء السبا والساونا في Galaxy Gym" />
             </div>
             <button class="gallery-arrow next" aria-label="Next">›</button>
           </div>
