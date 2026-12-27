@@ -1,0 +1,17 @@
+{
+  "name": "galaxy-gym",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Galaxy Gym October Gardens — Commit to be fit.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --test tests/services.test.cjs",
+    "lint": "node --check server.js && node --check js/service-cards.js && node --check js/service-page.js && node --check js/service-translations.js",
+    "test": "node --test tests/services.test.cjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

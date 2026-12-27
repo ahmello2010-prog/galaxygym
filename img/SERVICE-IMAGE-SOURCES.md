@@ -1,26 +1,24 @@
 # Service image sources
 
-These illustrative photos are from Pexels and are stored locally in this folder.
-They are stock photos and do not depict the actual Galaxy Gym premises.
-See the [Pexels license](https://www.pexels.com/license/) for usage terms.
+These photos are authentic Galaxy Gym photos stored locally in this folder, replacing all previous stock images.
 
-| Local file | Source |
+| Local file | Source photo |
 | --- | --- |
-| service-equipment.jpg | [TUBARONES PHOTOGRAPHY](https://www.pexels.com/photo/gym-equipment-inside-the-fitness-gym-9545914/) |
-| service-equipment-weights.jpg | [Jason Morrison](https://www.pexels.com/photo/a-barbell-and-weights-in-a-gym-19025673/) |
-| service-equipment-cardio.jpg | [Anastasia Shuraeva](https://www.pexels.com/photo/woman-running-on-a-treadmill-4944978/) |
-| service-health.jpg | [Ketut Subiyanto](https://www.pexels.com/photo/crop-woman-with-fitness-tracker-in-nature-4426516/) |
-| service-health-progress.jpg | [Anastasia Shuraeva](https://www.pexels.com/photo/person-writing-on-a-whiteboard-at-the-gym-4944984/) |
-| service-health-guidance.jpg | [Ketut Subiyanto](https://www.pexels.com/photo/personal-trainer-helping-woman-work-out-4854267/) |
-| service-trainers.jpg | [more late](https://www.pexels.com/photo/personal-trainer-assisting-client-on-gym-machine-30428668/) |
-| service-trainers-performance.jpg | [Vitaly Gariev](https://www.pexels.com/photo/personal-trainer-coaching-man-doing-push-ups-39219677/) |
-| service-trainers-warmup.jpg | [Pavel Danilyuk](https://www.pexels.com/photo/men-working-out-in-the-gym-6295708/) |
-| service-spa.jpg | [Gustavo Galeano Maz](https://www.pexels.com/photo/a-sauna-interior-25084818/) |
-| service-spa-relaxation.jpg | [Andrea Prochilo](https://www.pexels.com/photo/relaxing-massage-therapy-session-in-spa-setting-31234760/) |
-| service-spa-rest.jpg | [Marine Fougère](https://www.pexels.com/photo/serene-spa-interior-with-massage-table-and-candle-35884502/) |
-| service-activities.jpg | [Pavel Danilyuk](https://www.pexels.com/photo/group-of-people-exercising-together-6339358/) |
-| service-activities-cardio.jpg | [Man on an exercise bike](https://www.pexels.com/photo/man-on-an-exercise-bike-at-the-gym-4162580/) |
-| service-activities-dance.jpg | [Antonio Friedemann](https://www.pexels.com/photo/a-woman-in-belly-dance-costume-13667027/) |
-| service-safety.jpg | [hi room](https://www.pexels.com/photo/empty-interior-of-gym-17227607/) |
-| service-safety-equipment.jpg | [Kseniia Lopyreva](https://www.pexels.com/photo/dumbbells-placed-on-rack-in-gym-4959805/) |
-| service-safety-space.jpg | [Pavel Danilyuk](https://www.pexels.com/photo/equipment-for-exercise-on-the-floor-6339715/) |
+| service-equipment.jpg | Galaxy Gym resistance & strength machines |
+| service-equipment-weights.jpg | Galaxy Gym dumbbell & free weights training |
+| service-equipment-cardio.jpg | Galaxy Gym cardio & treadmill area |
+| service-health.jpg | Galaxy Gym spin cycling session |
+| service-health-progress.jpg | Galaxy Gym gymnastics coaching & progress |
+| service-health-guidance.jpg | Galaxy Gym personal training guidance |
+| service-trainers.jpg | Galaxy Gym trainer assisting member |
+| service-trainers-performance.jpg | Galaxy Gym gymnastics technique coaching |
+| service-trainers-warmup.jpg | Galaxy Gym warm-up & stretching mat |
+| service-spa.jpg | Galaxy Gym specialized massage workshop |
+| service-spa-relaxation.jpg | Galaxy Gym massage & relaxation session |
+| service-spa-rest.jpg | Galaxy Gym exterior & outdoor pool area |
+| service-activities.jpg | Galaxy Gym karate group class |
+| service-activities-cardio.jpg | Galaxy Gym indoor cycling cardio |
+| service-activities-dance.jpg | Galaxy Gym gymnastics & movement class |
+| service-safety.jpg | Galaxy Gym main gym floor interior |
+| service-safety-equipment.jpg | Galaxy Gym strength machines floor |
+| service-safety-space.jpg | Galaxy Gym open workout & cable area |
