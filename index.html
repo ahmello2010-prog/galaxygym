@@ -1222,87 +1222,97 @@
       (() => {
         const menuButton = document.querySelector(".menu-toggle");
         const nav = document.querySelector(".main-nav");
-        menuButton.addEventListener("click", () => {
-          const open = nav.classList.toggle("open");
-          menuButton.setAttribute("aria-expanded", String(open));
-          menuButton.textContent = open ? "✕" : "☰";
-        });
-        nav.querySelectorAll("a").forEach((link) =>
-          link.addEventListener("click", () => {
-            nav.classList.remove("open");
-            menuButton.setAttribute("aria-expanded", "false");
-            menuButton.textContent = "☰";
-          })
-        );
+        if (menuButton && nav) {
+          menuButton.addEventListener("click", () => {
+            const open = nav.classList.toggle("open");
+            menuButton.setAttribute("aria-expanded", String(open));
+            menuButton.textContent = open ? "✕" : "☰";
+          });
+          nav.querySelectorAll("a").forEach((link) =>
+            link.addEventListener("click", () => {
+              nav.classList.remove("open");
+              menuButton.setAttribute("aria-expanded", "false");
+              menuButton.textContent = "☰";
+            })
+          );
+        }
 
         const gallery = document.querySelector(".gallery-row");
-        const galleryTrack = gallery.querySelector(".gallery-track");
-        const galleryImages = [...galleryTrack.querySelectorAll("img")];
-        const getGalleryStep = () => {
-          const firstImg = galleryTrack.querySelector("img");
-          const styles = getComputedStyle(galleryTrack);
-          const gap = parseFloat(styles.columnGap || styles.gap) || 0;
-          return firstImg.getBoundingClientRect().width + gap;
-        };
-        let galleryIndex = 0;
-        let galleryTimer;
-        let galleryBusy = false;
-        let galleryTransitionTimer;
-        const firstClone = galleryImages[0].cloneNode(true);
-        const lastClone = galleryImages[galleryImages.length - 1].cloneNode(true);
-        galleryTrack.append(firstClone);
-        galleryTrack.prepend(lastClone);
-        const gallerySetPosition = (index) => {
-          galleryTrack.style.transition = "none";
-          galleryTrack.style.transform = `translateX(-${index * getGalleryStep()}px)`;
-          galleryTrack.offsetHeight;
-        };
-        galleryIndex = 1;
-        gallerySetPosition(galleryIndex);
-        function moveGallery(direction) {
-          if (galleryBusy) return;
-          galleryBusy = true;
-          galleryIndex += direction;
-          galleryTrack.style.transition = "transform .48s ease";
-          galleryTrack.style.transform = `translateX(-${galleryIndex * getGalleryStep()}px)`;
-          clearTimeout(galleryTransitionTimer);
-          galleryTransitionTimer = setTimeout(() => {
-            if (galleryIndex === galleryImages.length + 1) {
-              galleryIndex = 1;
-              gallerySetPosition(galleryIndex);
-            } else if (galleryIndex === 0) {
-              galleryIndex = galleryImages.length;
-              gallerySetPosition(galleryIndex);
-            }
-            galleryBusy = false;
-          }, 500);
+        const galleryTrack = gallery ? gallery.querySelector(".gallery-track") : null;
+        const galleryImages = galleryTrack ? [...galleryTrack.querySelectorAll("img")] : [];
+        if (gallery && galleryTrack && galleryImages.length > 0) {
+          const getGalleryStep = () => {
+            const firstImg = galleryTrack.querySelector("img");
+            if (!firstImg) return 0;
+            const styles = getComputedStyle(galleryTrack);
+            const gap = parseFloat(styles.columnGap || styles.gap) || 0;
+            return firstImg.getBoundingClientRect().width + gap;
+          };
+          let galleryIndex = 0;
+          let galleryTimer;
+          let galleryBusy = false;
+          let galleryTransitionTimer;
+          const firstClone = galleryImages[0].cloneNode(true);
+          const lastClone = galleryImages[galleryImages.length - 1].cloneNode(true);
+          galleryTrack.append(firstClone);
+          galleryTrack.prepend(lastClone);
+          const gallerySetPosition = (index) => {
+            galleryTrack.style.transition = "none";
+            galleryTrack.style.transform = `translateX(-${index * getGalleryStep()}px)`;
+            galleryTrack.offsetHeight;
+          };
+          galleryIndex = 1;
+          gallerySetPosition(galleryIndex);
+          function moveGallery(direction) {
+            if (galleryBusy) return;
+            galleryBusy = true;
+            galleryIndex += direction;
+            galleryTrack.style.transition = "transform .48s ease";
+            galleryTrack.style.transform = `translateX(-${galleryIndex * getGalleryStep()}px)`;
+            clearTimeout(galleryTransitionTimer);
+            galleryTransitionTimer = setTimeout(() => {
+              if (galleryIndex === galleryImages.length + 1) {
+                galleryIndex = 1;
+                gallerySetPosition(galleryIndex);
+              } else if (galleryIndex === 0) {
+                galleryIndex = galleryImages.length;
+                gallerySetPosition(galleryIndex);
+              }
+              galleryBusy = false;
+            }, 500);
+          }
+          function startGalleryAutoplay() {
+            clearInterval(galleryTimer);
+            galleryTimer = setInterval(() => moveGallery(1), 3500);
+          }
+          const prevButton = gallery.querySelector(".prev");
+          const nextButton = gallery.querySelector(".next");
+          if (prevButton) prevButton.addEventListener("click", () => moveGallery(-1));
+          if (nextButton) nextButton.addEventListener("click", () => moveGallery(1));
+          gallery.addEventListener("mouseenter", () => clearInterval(galleryTimer));
+          gallery.addEventListener("mouseleave", startGalleryAutoplay);
+          gallery.addEventListener("focusin", () => clearInterval(galleryTimer));
+          gallery.addEventListener("focusout", startGalleryAutoplay);
+          startGalleryAutoplay();
+          window.addEventListener("resize", () => gallerySetPosition(galleryIndex));
         }
-        function startGalleryAutoplay() {
-          clearInterval(galleryTimer);
-          galleryTimer = setInterval(() => moveGallery(1), 3500);
-        }
-        gallery.querySelector(".prev").addEventListener("click", () => moveGallery(-1));
-        gallery.querySelector(".next").addEventListener("click", () => moveGallery(1));
-        gallery.addEventListener("mouseenter", () => clearInterval(galleryTimer));
-        gallery.addEventListener("mouseleave", startGalleryAutoplay);
-        gallery.addEventListener("focusin", () => clearInterval(galleryTimer));
-        gallery.addEventListener("focusout", startGalleryAutoplay);
-        startGalleryAutoplay();
-        window.addEventListener("resize", () => gallerySetPosition(galleryIndex));
+
         const sections = [...document.querySelectorAll("main section[id], main div[id]")];
         const navLinks = [...document.querySelectorAll(".main-nav a")];
-        const observer = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (!entry.isIntersecting) return;
-              navLinks.forEach((link) =>
-                link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`)
-              );
-            });
-          },
-          { rootMargin: "-35% 0px -55% 0px" }
-        );
-        sections.forEach((section) => observer.observe(section));
+        if (sections.length > 0 && navLinks.length > 0 && "IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                navLinks.forEach((link) =>
+                  link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`)
+                );
+              });
+            },
+            { rootMargin: "-35% 0px -55% 0px" }
+          );
+          sections.forEach((section) => observer.observe(section));
+        }
       })();
     </script>
   </body>
