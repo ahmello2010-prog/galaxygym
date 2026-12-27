@@ -27,30 +27,6 @@
       "Calls: 010 30479365. WhatsApp: 010 30674439."
     ],
     [
-      "مواعيد الجيم إيه؟",
-      "للتفاصيل المؤكدة كلمنا على واتساب من الأيقونة تحت.",
-      "What are the opening hours?",
-      "Message us on WhatsApp (icon below) to confirm."
-    ],
-    [
-      "في مواعيد للسيدات؟",
-      "للتفاصيل المؤكدة كلمنا على واتساب من الأيقونة تحت.",
-      "Are there women-only hours?",
-      "Message us on WhatsApp (icon below) to confirm."
-    ],
-    [
-      "ينفع أجرب قبل ما أشترك؟",
-      "للتفاصيل المؤكدة كلمنا على واتساب من الأيقونة تحت.",
-      "Can I try before joining?",
-      "Message us on WhatsApp (icon below) to confirm."
-    ],
-    [
-      "أقل سن للاشتراك كام؟",
-      "للتفاصيل المؤكدة كلمنا على واتساب من الأيقونة تحت.",
-      "What is the minimum age?",
-      "Message us on WhatsApp (icon below) to confirm."
-    ],
-    [
       "أنا مبتدئ، أبدأ إزاي؟",
       "ابدأ بوزن خفيف، واطلب من المدرب يشرحلك الحركة.",
       "I’m a beginner. How do I start?",
@@ -80,30 +56,7 @@
       "Is there oriental dance?",
       "Yes, with instructor Dina Ahmed."
     ],
-    [
-      "في سبا أو ساونا؟",
-      "في قسم سبا واسترخاء. اسأل الفريق عن الجلسات المتاحة.",
-      "Is there a spa or sauna?",
-      "There is a spa and relaxation section. Ask the team which sessions are available."
-    ],
-    [
-      "في لوكرز ودش؟",
-      "للتفاصيل المؤكدة كلمنا على واتساب من الأيقونة تحت.",
-      "Are there lockers and showers?",
-      "Message us on WhatsApp (icon below) to confirm."
-    ],
-    [
-      "في ركنة عربيات؟",
-      "للتفاصيل المؤكدة كلمنا على واتساب من الأيقونة تحت.",
-      "Is parking available?",
-      "Message us on WhatsApp (icon below) to confirm."
-    ],
-    [
-      "في نظام غذائي أو أخصائي تغذية؟",
-      "للتفاصيل المؤكدة كلمنا على واتساب من الأيقونة تحت.",
-      "Do you offer nutrition plans?",
-      "Message us on WhatsApp (icon below) to confirm."
-    ],
+    ["في سبا أو ساونا؟", "في قسم سبا واسترخاء.", "Is there a spa or sauna?", "There is a spa and relaxation section."],
     [
       "عندي إصابة أو مرض، أتمرن؟",
       "استشير دكتورك الأول، وبلّغ المدرب قبل التمرين.",
