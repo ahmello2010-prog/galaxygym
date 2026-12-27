@@ -553,6 +553,7 @@
         width: min(240px, 100%);
         height: 100px;
         margin: 0 auto 4px;
+        filter: brightness(0) invert(1);
       }
       .watermark-fallback {
         display: none;
@@ -984,8 +985,7 @@
         if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
           player.removeAttribute("autoplay");
         }
-        import("https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js")
-          .catch(showFallback);
+        import("https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js").catch(showFallback);
       }
     </script>
   </head>
@@ -1234,7 +1234,9 @@
         <div class="watermark" dir="ltr">
           <dotlottie-wc
             src="https://lottie.host/aa7873a7-340d-4d78-ae47-2d44726de3ce/M3Y8uzSbYd.lottie"
-            autoplay loop aria-hidden="true"></dotlottie-wc>
+            autoplay
+            loop
+            aria-hidden="true"></dotlottie-wc>
           <span class="watermark-fallback">GALAXY GYM</span>
           <small>COMMIT TO BE FIT</small>
         </div>
