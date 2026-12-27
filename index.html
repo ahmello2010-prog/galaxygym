@@ -546,6 +546,22 @@
       .watermark small {
         font-size: 12px;
         letter-spacing: 3px;
+        display: block;
+      }
+      .watermark dotlottie-wc {
+        display: block;
+        width: min(240px, 100%);
+        height: 100px;
+        margin: 0 auto 4px;
+      }
+      .watermark-fallback {
+        display: none;
+      }
+      .watermark.lottie-unavailable .watermark-fallback {
+        display: block;
+      }
+      .watermark.lottie-unavailable dotlottie-wc {
+        display: none;
       }
       .site-footer {
         border-top: 1px solid #303330;
@@ -628,7 +644,7 @@
           grid-template-columns: 1.6fr 0.8fr 0.8fr;
         }
         .watermark {
-          display: none;
+          min-width: 0;
         }
       }
       @media (max-width: 760px) {
@@ -959,6 +975,19 @@
     <link rel="stylesheet" href="css/service-cards.css" />
     <script defer src="js/service-translations.js"></script>
     <script defer src="js/service-cards.js"></script>
+    <script type="module">
+      const watermark = document.querySelector(".watermark");
+      const player = watermark?.querySelector("dotlottie-wc");
+      const showFallback = () => watermark?.classList.add("lottie-unavailable");
+      if (player) {
+        player.addEventListener("error", showFallback);
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          player.removeAttribute("autoplay");
+        }
+        import("https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js")
+          .catch(showFallback);
+      }
+    </script>
   </head>
   <body>
     <header class="site-header">
@@ -1202,7 +1231,13 @@
             &nbsp;Galaxy Gym</a
           >
         </div>
-        <div class="watermark">GALAXY GYM<br /><small>COMMIT TO BE FIT</small></div>
+        <div class="watermark" dir="ltr">
+          <dotlottie-wc
+            src="https://lottie.host/aa7873a7-340d-4d78-ae47-2d44726de3ce/M3Y8uzSbYd.lottie"
+            autoplay loop aria-hidden="true"></dotlottie-wc>
+          <span class="watermark-fallback">GALAXY GYM</span>
+          <small>COMMIT TO BE FIT</small>
+        </div>
       </section>
     </main>
 
