@@ -13,6 +13,10 @@ app.get("/", (_req, res) => {
   res.sendFile(path.join(rootDir, "index.html"));
 });
 
-app.listen(PORT, HOST, () => {
-  console.log(`Galaxy Gym static server running at http://${HOST}:${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, HOST, () => {
+    console.log(`Galaxy Gym static server running at http://${HOST}:${PORT}`);
+  });
+}
+
+module.exports = app;
