@@ -16,16 +16,16 @@
       description: pair("متابعة لنشاطك وتقدمك مع توجيه عملي يساعدك على التدريب بوتيرة تناسبك.", "Track your activity and progress with practical guidance for training at a pace that suits you."),
       sections: [
         section(pair("متابعة النشاط", "Activity tracking"), pair("راقب مدة نشاطك ووتيرته خلال التمرين لتتعرف على نمط تدريبك. يمكن أن تساعدك الساعة الرياضية في تسجيل هذه المعلومات.", "Notice the duration and pace of your activity during a session. A fitness watch can help you record these details."), "service-health", pair("متدربون في حصة الدراجات الثابتة لمتابعة النشاط داخل Galaxy Gym", "Members during a spin cycling session tracking activity inside Galaxy Gym")),
-        section(pair("مراجعة التقدم", "Progress reviews"), pair("راجع سجل تمارينك بانتظام لملاحظة ما تحسن وما يحتاج إلى وقت إضافي. استخدم أهدافًا تدريجية يمكن متابعتها.", "Review your training notes regularly to see what has improved and what needs more time. Set gradual, trackable goals."), "service-health-progress", pair("مدربون يتابعون تقدم المتدربين في حصة الجمباز", "Coaches guiding trainees progress in gymnastics class")),
-        section(pair("التوجيه أثناء التدريب", "Guidance during training"), pair("اطلب من المدرب توضيح طريقة الحركة والراحة بين الجولات. أخبره إذا شعرت بألم أو دوار وتوقف عن التمرين عند الحاجة.", "Ask a trainer about movement technique and rest between sets. Tell them if you feel pain or dizziness and stop exercising when needed."), "service-health-guidance", pair("مدرب يوجه متدربًا أثناء التمرين داخل Galaxy Gym", "A trainer guiding a member during a workout inside Galaxy Gym"))
+        section(pair("مراجعة التقدم", "Progress reviews"), pair("راجع سجل تمارينك بانتظام لملاحظة ما تحسن وما يحتاج إلى وقت إضافي. استخدم أهدافًا تدريجية يمكن متابعتها.", "Review your training notes regularly to see what has improved and what needs more time. Set gradual, trackable goals."), "service-health-progress", pair("أطفال جالسون على بساط التدريب في Galaxy Gym", "Children seated on the training mat at Galaxy Gym")),
+        section(pair("التوجيه أثناء التدريب", "Guidance during training"), pair("اطلب من المدرب توضيح طريقة الحركة والراحة بين الجولات. أخبره إذا شعرت بألم أو دوار وتوقف عن التمرين عند الحاجة.", "Ask a trainer about movement technique and rest between sets. Tell them if you feel pain or dizziness and stop exercising when needed."), "service-health-guidance", pair("مدربون وأطفال في صورة جماعية بالميداليات في Galaxy Gym", "Coaches and children posing with medals at Galaxy Gym"))
       ]
     },
     trainers: {
       title: pair("مدربين محترفين", "Professional trainers"),
       description: pair("توجيه فردي يساعدك على تنظيم التدريب وتحسين أسلوب الحركة والاستعداد لكل حصة.", "Individual coaching to help you structure training, refine movement and prepare for each session."),
       sections: [
-        section(pair("التدريب الشخصي", "Personal training"), pair("ناقش أهدافك وخبرتك مع المدرب لوضع خطة تدريب تناسب وقتك ومستواك. تتغير الخطة مع تقدمك واحتياجاتك.", "Discuss your goals and experience with a trainer to shape a plan around your schedule and level. The plan can evolve as your needs change."), "service-trainers", pair("مدرب يوجه متدربًا على جهاز رياضي داخل Galaxy Gym", "A trainer guiding a member on a gym machine inside Galaxy Gym")),
-        section(pair("تحسين الأداء", "Improving technique"), pair("يراقب المدرب طريقة تنفيذ التمرين ويقدم ملاحظات عن الوضعية والتحكم. يساعد التدرج في الحمل على بناء مهارة الحركة بثبات.", "A trainer observes your exercise technique and offers feedback on position and control. Gradual changes in load help you practice movements consistently."), "service-trainers-performance", pair("مدرب يتابع الأداء الحركي في حصة الجمباز", "A coach monitoring technique during gymnastics training")),
+        section(pair("التدريب الشخصي", "Personal training"), pair("ناقش أهدافك وخبرتك مع المدرب لوضع خطة تدريب تناسب وقتك ومستواك. تتغير الخطة مع تقدمك واحتياجاتك.", "Discuss your goals and experience with a trainer to shape a plan around your schedule and level. The plan can evolve as your needs change."), "service-trainers", pair("مدربون وأطفال في صورة جماعية بالميداليات في Galaxy Gym", "Coaches and children posing with medals at Galaxy Gym")),
+        section(pair("تحسين الأداء", "Improving technique"), pair("يراقب المدرب طريقة تنفيذ التمرين ويقدم ملاحظات عن الوضعية والتحكم. يساعد التدرج في الحمل على بناء مهارة الحركة بثبات.", "A trainer observes your exercise technique and offers feedback on position and control. Gradual changes in load help you practice movements consistently."), "service-trainers-performance", pair("أطفال جالسون على بساط التدريب في Galaxy Gym", "Children seated on the training mat at Galaxy Gym")),
         section(pair("الإحماء والاستعداد", "Warm-up and preparation"), pair("ابدأ بحركات خفيفة تناسب التمرين القادم. يمكن للمدرب اقتراح إحماء تدريجي يساعدك على الاستعداد للحصة.", "Begin with light movements suited to the session ahead. A trainer can suggest a gradual warm-up to help you prepare."), "service-trainers-warmup", pair("تمارين إحماء وإطالة على بساط التدريب في Galaxy Gym", "Warm-up and stretching on the training mat at Galaxy Gym"))
       ]
     },
@@ -40,11 +40,11 @@
     },
     activities: {
       title: pair("أنشطة متنوعة", "Varied activities"),
-      description: pair("نوّع روتينك بين الحصص الجماعية والكارديو والرقص الشرقي.", "Bring variety to your routine with group workouts, cardio and oriental dance."),
+      description: pair("نوّع روتينك بين الحصص الجماعية والكارديو والكاراتيه.", "Bring variety to your routine with group workouts, cardio and karate."),
       sections: [
         section(pair("التمارين الجماعية", "Group workouts"), pair("تدرب مع المجموعة في حصة يقودها مدرب. تجمع الحصص بين الحركة والتفاعل وتتيح لك المشاركة بوتيرة تناسبك.", "Join a trainer-led group session. Classes combine movement and interaction, with room to work at your own pace."), "service-activities", pair("حصة كاراتيه وتدريب جماعي في Galaxy Gym", "Karate and group training class at Galaxy Gym")),
         section(pair("الكارديو", "Cardio"), pair("جرّب التمارين الهوائية على أجهزة مثل الدراجة الثابتة. بدّل بين فترات النشاط والراحة بما يلائم مستوى لياقتك.", "Try aerobic exercise on equipment such as a stationary bike. Alternate activity and rest in a way that suits your fitness level."), "service-activities-cardio", pair("تدريب الدراجات الثابتة والكارديو في Galaxy Gym", "Spinning and cardio workout at Galaxy Gym")),
-        section(pair("الرقص الشرقي", "Oriental dance"), pair("استكشف الإيقاع والتنسيق من خلال حركات الرقص الشرقي. ابدأ بالخطوات الأساسية وركز على الحركة المريحة والتدرج.", "Explore rhythm and coordination through oriental dance movements. Start with basic steps and focus on comfortable, gradual practice."), "service-activities-dance", pair("تمارين المرونة والتوازن والحركة في Galaxy Gym", "Flexibility, balance and movement class at Galaxy Gym"))
+        section(pair("الكاراتيه", "Karate"), pair("تعرّف على أساسيات الكاراتيه في حصة جماعية بإشراف المدرب، مع التركيز على التوازن والتنسيق والتدرج.", "Explore karate fundamentals in a trainer-led group class, focusing on balance, coordination and gradual practice."), "service-activities-karate", pair("أطفال في حصة الكاراتيه في Galaxy Gym", "Children in a karate class at Galaxy Gym"))
       ]
     },
     safety: {
@@ -124,8 +124,8 @@
         pair("جرّب فترات نشاط مريحة تتخللها فترات أهدأ. لا تحتاج إلى مقارنة سرعتك بسرعة شخص آخر، فاختيار وتيرة مناسبة يساعدك على الاستمرار والاستمتاع بالنشاط.", "Try comfortable periods of activity with calmer intervals in between. There is no need to match someone else’s speed, and a suitable pace can make the activity easier to enjoy.")
       ],
       [
-        pair("الرقص الشرقي يجمع بين الاستماع للإيقاع وتنسيق الحركة. يبدأ التعلم من خطوات بسيطة، ثم تتضح العلاقة بين الحركات مع الممارسة والتكرار بهدوء.", "Oriental dance brings rhythm and coordinated movement together. Learning starts with simple steps, and the relationship between movements becomes clearer with calm, repeated practice."),
-        pair("استمتع بتجربة الإيقاعات المختلفة واطلب شرح الحركة إذا احتجت إليه. التركيز على الخطوات الأساسية يمنحك وقتًا لتتعود عليها قبل إضافة حركات جديدة.", "Enjoy trying different rhythms and ask for an explanation whenever a movement is unclear. Spending time on the basics lets you get comfortable before adding new steps.")
+        pair("تجمع حصة الكاراتيه بين التوازن وتنسيق الحركة. يبدأ التعلم من وضعيات وخطوات أساسية بإشراف المدرب.", "Karate practice combines balance and coordination. Learning begins with basic positions and steps under the instructor’s guidance."),
+        pair("ركز على الخطوات الأساسية واطلب شرح الحركة إذا احتجت إليه. خذ وقتك في التدريب قبل الانتقال إلى حركات جديدة.", "Focus on basic steps and ask for an explanation whenever a movement is unclear. Take time to practice before moving on to new movements.")
       ]
     ],
     safety: [

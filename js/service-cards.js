@@ -51,10 +51,10 @@
       "Yes, trainer-led group classes, plus cardio."
     ],
     [
-      "في رقص شرقي؟",
-      "أيوه، ومعانا دينا أحمد مدربة الرقص الشرقي.",
-      "Is there oriental dance?",
-      "Yes, with instructor Dina Ahmed."
+      "في كاراتيه؟",
+      "أيوه، في حصص كاراتيه جماعية.",
+      "Are there karate classes?",
+      "Yes, there are group karate classes."
     ],
     ["في سبا أو ساونا؟", "في قسم سبا واسترخاء.", "Is there a spa or sauna?", "There is a spa and relaxation section."],
     [
