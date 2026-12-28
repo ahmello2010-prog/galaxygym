@@ -972,6 +972,102 @@
           grid-template-columns: 1fr;
         }
       }
+      /* فروعنا: تدلّي الكروت ثم خط الخبرة */
+      html[lang="en"] .branches-block {
+        direction: ltr;
+      }
+      .branches-grid {
+        perspective: 900px;
+      }
+      .branch-card {
+        transform-origin: top center;
+      }
+      .branches-block.drop-ready .branch-card {
+        opacity: 0;
+      }
+      .branches-block.drop-ready.drop-in .branch-card {
+        opacity: 1;
+        animation: branch-drop 0.9s cubic-bezier(0.3, 0.7, 0.4, 1) backwards;
+      }
+      /* ترتيب DOM + اتجاه الصفحة = يمين لشمال بالعربي والعكس بالإنجليزي */
+      .drop-in .branch-card:nth-child(2) {
+        animation-delay: 0.45s !important;
+      }
+      .drop-in .branch-card:nth-child(3) {
+        animation-delay: 0.9s !important;
+      }
+      @keyframes branch-drop {
+        0% {
+          opacity: 0;
+          transform: translateY(-18px) rotateX(-90deg);
+        }
+        45% {
+          opacity: 1;
+          transform: rotateX(22deg);
+        }
+        65% {
+          transform: rotateX(-12deg);
+        }
+        82% {
+          transform: rotateX(5deg);
+        }
+        100% {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .experience-line {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-top: 22px;
+        color: #b5e900;
+        font-size: 18px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+      .experience-line::before,
+      .experience-line::after {
+        content: "";
+        flex: 1;
+        height: 2px;
+        background: #b5e900;
+        box-shadow: 0 0 10px rgba(181, 233, 0, 0.5);
+      }
+      /* الخط بيتمد من النص للطرفين */
+      .experience-line::before {
+        transform-origin: right;
+      }
+      .experience-line::after {
+        transform-origin: left;
+      }
+      html[lang="en"] .experience-line::before {
+        transform-origin: right;
+      }
+      /* يظهر بعد ما الكارت الأخير يخلص (0.9 + 0.9 ثانية) */
+      .drop-ready .experience-line {
+        visibility: hidden;
+      }
+      .drop-ready.drop-in .experience-line {
+        visibility: visible;
+      }
+      .drop-in .experience-line::before,
+      .drop-in .experience-line::after {
+        animation: line-grow 0.7s ease 1.8s backwards;
+      }
+      .drop-in .experience-line span {
+        animation: line-text 0.5s ease 1.8s backwards;
+      }
+      @keyframes line-grow {
+        from {
+          transform: scaleX(0);
+        }
+      }
+      @keyframes line-text {
+        from {
+          opacity: 0;
+        }
+      }
     </style>
     <link rel="stylesheet" href="css/service-cards.css" />
     <script defer src="js/service-translations.js"></script>
@@ -1181,6 +1277,9 @@
               >
             </article>
           </div>
+          <div class="experience-line">
+            <span data-ar="خبرة 20 عاماً" data-en="20 years of experience">خبرة 20 عاماً</span>
+          </div>
         </div>
       </section>
 
@@ -1357,6 +1456,19 @@
             { rootMargin: "-35% 0px -55% 0px" }
           );
           sections.forEach((section) => observer.observe(section));
+        }
+        // فروعنا: شغّل التدلّي كل ما الزائر يوصل للقسم
+        const branches = document.querySelector(".branches-block");
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (branches && !reduceMotion && "IntersectionObserver" in window) {
+          branches.classList.add("drop-ready");
+          new IntersectionObserver(
+            ([entry]) => {
+              if (entry.intersectionRatio >= 0.35) branches.classList.add("drop-in");
+              else if (!entry.isIntersecting) branches.classList.remove("drop-in");
+            },
+            { threshold: [0, 0.35] }
+          ).observe(branches);
         }
       })();
     </script>
